@@ -1,0 +1,293 @@
+{
+  "summary": "Found 1 relevant postings for Full-Stack Developer in Worldwide in the retrieved sample. 1 disclose pay; findings describe this provider sample and cannot establish candidate availability.",
+  "insights": [
+    {
+      "finding": "The retrieved sample contains 1 relevant postings across 1 employers; this is not a total-market vacancy count.",
+      "confidence": "Low",
+      "postings": 1,
+      "evidence_ids": [
+        "remotive:2091165"
+      ]
+    },
+    {
+      "finding": "0 sampled postings were published within the last seven days.",
+      "confidence": "Low",
+      "postings": 0,
+      "evidence_ids": []
+    },
+    {
+      "finding": "1 of 1 relevant postings disclose pay; 0 support comparable annual salary statistics.",
+      "confidence": "Low",
+      "postings": 1,
+      "evidence_ids": [
+        "remotive:2091165"
+      ]
+    },
+    {
+      "finding": "AWS appears explicitly in 1 of 1 relevant postings.",
+      "confidence": "Low",
+      "postings": 1,
+      "evidence_ids": [
+        "remotive:2091165"
+      ]
+    },
+    {
+      "finding": "authorization appears explicitly in 1 of 1 relevant postings.",
+      "confidence": "Low",
+      "postings": 1,
+      "evidence_ids": [
+        "remotive:2091165"
+      ]
+    },
+    {
+      "finding": "aws bedrock appears explicitly in 1 of 1 relevant postings.",
+      "confidence": "Low",
+      "postings": 1,
+      "evidence_ids": [
+        "remotive:2091165"
+      ]
+    },
+    {
+      "finding": "aws cloudtrail appears explicitly in 1 of 1 relevant postings.",
+      "confidence": "Low",
+      "postings": 1,
+      "evidence_ids": [
+        "remotive:2091165"
+      ]
+    },
+    {
+      "finding": "clerk appears explicitly in 1 of 1 relevant postings.",
+      "confidence": "Low",
+      "postings": 1,
+      "evidence_ids": [
+        "remotive:2091165"
+      ]
+    }
+  ],
+  "recommendations": {
+    "job_title": "Full-Stack Developer",
+    "salary_band": "Insufficient comparable disclosed pay; validate a salary band with additional employer data.",
+    "top_skills": [
+      "AWS",
+      "authorization",
+      "aws bedrock",
+      "aws cloudtrail",
+      "clerk"
+    ]
+  },
+  "hiring_outlook": {
+    "label": "Competitive",
+    "reason": "Provisional planning label: candidate supply is unmeasured; postings alone cannot establish hiring ease."
+  },
+  "metrics": {
+    "relevant_postings": 1,
+    "retrieved_postings": 2,
+    "employers": {
+      "Fluence International, Inc.": 1
+    },
+    "published_last_7_days": 0,
+    "pay_disclosure_share": 1.0,
+    "normalized_pay_share": 0.0,
+    "salary": null,
+    "skills": {
+      "AWS": 1,
+      "authorization": 1,
+      "aws bedrock": 1,
+      "aws cloudtrail": 1,
+      "clerk": 1,
+      "convex": 1,
+      "datadog": 1,
+      "encryption in transit/at rest": 1,
+      "logging": 1,
+      "monitor performance": 1,
+      "n8n": 1,
+      "next.js": 1,
+      "react": 1,
+      "role-based access": 1,
+      "secrets management": 1,
+      "secure authentication": 1,
+      "secure storage": 1,
+      "sentry": 1,
+      "typescript/javascript": 1
+    }
+  },
+  "run_notes": {
+    "mode": "live",
+    "request": {
+      "role": "Full-Stack Developer",
+      "location": "Worldwide",
+      "country": "us",
+      "currency": "USD",
+      "work_mode": "remote",
+      "seniority": ""
+    },
+    "conversation": [],
+    "searches": [
+      {
+        "query": {
+          "page": 1,
+          "query": "Full-Stack Developer"
+        },
+        "skipped": 0,
+        "provider": "remotive",
+        "returned": 1,
+        "plan": {
+          "titles": [
+            "Full-Stack Developer"
+          ],
+          "location": "Worldwide",
+          "days": 30,
+          "target": 30
+        }
+      },
+      {
+        "query": {
+          "page": 2,
+          "query": "Full-Stack Developer"
+        },
+        "skipped": 0,
+        "provider": "remotive",
+        "returned": 0,
+        "plan": {
+          "titles": [
+            "Full-Stack Developer"
+          ],
+          "location": "Worldwide",
+          "days": 30,
+          "target": 30
+        }
+      },
+      {
+        "query": {
+          "page": 1,
+          "query": "Full Stack Developer"
+        },
+        "error": "Query or page outside search plan",
+        "returned": 0,
+        "plan": {
+          "titles": [
+            "Full-Stack Developer"
+          ],
+          "location": "Worldwide",
+          "days": 30,
+          "target": 30
+        }
+      },
+      {
+        "query": {
+          "page": 1,
+          "query": "Full-Stack Developer"
+        },
+        "skipped": 0,
+        "provider": "remotive",
+        "returned": 1,
+        "plan": {
+          "titles": [
+            "Full-Stack Developer"
+          ],
+          "location": "Worldwide",
+          "days": 60,
+          "target": 30
+        }
+      },
+      {
+        "query": {
+          "page": 2,
+          "query": "Full-Stack Developer"
+        },
+        "skipped": 0,
+        "provider": "remotive",
+        "returned": 0,
+        "plan": {
+          "titles": [
+            "Full-Stack Developer"
+          ],
+          "location": "Worldwide",
+          "days": 60,
+          "target": 30
+        }
+      },
+      {
+        "query": {
+          "page": 1,
+          "query": "Full-Stack Developer"
+        },
+        "skipped": 0,
+        "provider": "remotive",
+        "returned": 1,
+        "plan": {
+          "titles": [
+            "Full-Stack Developer",
+            "Full Stack Engineer",
+            "Web Application Developer"
+          ],
+          "location": "Worldwide",
+          "days": 90,
+          "target": 30
+        }
+      },
+      {
+        "query": {
+          "page": 1,
+          "query": "Full Stack Engineer"
+        },
+        "skipped": 0,
+        "provider": "remotive",
+        "returned": 1,
+        "plan": {
+          "titles": [
+            "Full-Stack Developer",
+            "Full Stack Engineer",
+            "Web Application Developer"
+          ],
+          "location": "Worldwide",
+          "days": 90,
+          "target": 30
+        }
+      },
+      {
+        "query": {
+          "page": 2,
+          "query": "Full-Stack Developer"
+        },
+        "skipped": 0,
+        "provider": "remotive",
+        "returned": 0,
+        "plan": {
+          "titles": [
+            "Full-Stack Developer",
+            "Full Stack Engineer",
+            "Web Application Developer"
+          ],
+          "location": "Worldwide",
+          "days": 90,
+          "target": 30
+        }
+      }
+    ],
+    "attempts": 3,
+    "postings_analyzed": 2,
+    "generated_at": "2026-12-12T16:59:58.984726+00:00",
+    "assumptions": [
+      "Query or page outside search plan",
+      "Remotive covers remote listings only, delayed by 24h; results are not a city-wide or on-site market census. Source: https://remotive.com",
+      "Rejected skill claims without matching verbatim evidence.",
+      "Job postings measure advertised demand, not candidate supply or time-to-hire. Outlook is a low-confidence planning heuristic.",
+      "Salary: hourly x 2,080; monthly x 12. No FX conversion. Exclude predictions, missing bounds and ambiguous text.",
+      "Confidence: High requires >=50 supporting postings and >=70% coverage for pay; Medium >=15 and >=30%; otherwise Low. Provider selection bias remains.",
+      "Matching employer/title/location and canonical URL duplicates collapse; this may merge separate openings.",
+      "Target sample size not reached after at most two broadening retries; conclusions are directional."
+    ]
+  },
+  "sources": [
+    {
+      "id": "remotive:2091165",
+      "title": "Full-Stack Developer",
+      "employer": "Fluence International, Inc.",
+      "location": "Worldwide",
+      "url": "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165",
+      "published": "2026-11-29T18:56:57",
+      "source": "Remotive"
+    }
+  ]
+}

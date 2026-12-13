@@ -1,0 +1,18 @@
+[
+  {
+    "questions": [
+      {
+        "field": "role",
+        "question": "Which specific role or engineering discipline (e.g. Software Engineer)?"
+      },
+      {
+        "field": "location",
+        "question": "Which city, or explicitly say statewide/countrywide (e.g. Austin, Texas or Texas statewide)?"
+      }
+    ],
+    "answers": {
+      "role": "Software Engineer",
+      "location": "Austin, Texas"
+    }
+  }
+]

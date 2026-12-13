@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Talent Market Scout</title>
+  <link rel="stylesheet" href="/static/app.css">
+  <script src="/static/app.js" defer></script>
+</head>
+<body><main>
+  <header class="masthead">
+    <div><h1>Talent Market Scout</h1><p>Hiring decisions, grounded in real job advertisements.</p></div>
+    <label class="button secondary import-button">Open saved brief<input id="importBrief" type="file" accept=".json,application/json"><span class="sr-only">Choose a JSON market brief from this device</span></label>
+  </header>
+  <details id="requestPanel" class="request-panel" open>
+    <summary><span>Define your hiring market</span><span class="summary-hint" id="requestHint">Role, location and work arrangement</span></summary>
+    <form id="intake"><div class="form-grid">
+      <label>Job title<input name="role" value="Data Analyst" maxlength="150" placeholder="e.g. Data Analyst"></label>
+      <label>Location / eligibility<input name="location" value="Bangalore" maxlength="150" placeholder="City or Worldwide"></label>
+      <label>Country<select name="country"><option value="us">United States</option><option value="in" selected>India</option><option value="gb">United Kingdom</option><option value="ca">Canada</option><option value="au">Australia</option></select></label>
+      <label>Currency<select name="currency"><option>USD</option><option selected>INR</option><option>GBP</option><option>CAD</option><option>AUD</option></select></label>
+      <label>Work arrangement<select name="work_mode"><option value="remote">Remote</option><option value="any">Any</option><option value="onsite">On-site</option><option value="hybrid">Hybrid</option></select></label>
+      <label>Job source<select name="provider"><option value="himalayas">Himalayas — remote jobs</option><option value="remotive">Remotive — remote jobs</option><option value="adzuna">Adzuna — credentials required</option></select></label>
+    </div><div class="form-footer"><div><label class="check-label"><input type="checkbox" name="approve_plan"> Review the search plan before research starts</label><p class="muted small">Himalayas and Remotive cover remote eligibility, not all local vacancies.</p></div><button type="submit">Build market brief</button></div></form>
+  </details>
+  <p id="status" role="status" aria-live="polite"></p>
+  <section id="pause" class="pause-panel" hidden aria-labelledby="pauseTitle"><h2 id="pauseTitle">A little more detail</h2><p class="muted">Your answers continue this same research run.</p><form id="resume"><div id="questions"></div><button type="submit">Continue this run</button></form></section>
+  <article id="result" hidden aria-labelledby="reportTitle">
+    <div class="report-heading"><div><p class="report-kind">Talent market brief</p><h2 id="reportTitle"></h2><p id="reportContext" class="report-context"></p></div><div class="report-actions"><div id="downloads"></div><button class="secondary" id="printReport" type="button">Print report</button></div></div>
+    <p id="reportSummary" class="report-summary"></p><dl id="metrics" class="metrics-strip"></dl>
+    <div id="brief" class="report-body">
+      <div class="research-columns">
+        <section class="skills-section" aria-labelledby="skillsTitle"><div class="section-heading"><h3 id="skillsTitle">Skills employers ask for</h3><span class="muted small">Share of relevant postings</span></div><p class="section-intro">Each skill is counted once per posting.</p><ol id="skillBars" class="skill-bars"></ol><button class="text-button" id="toggleSkills" type="button" aria-expanded="false">Show more skills</button></section>
+        <aside class="compensation-panel" aria-labelledby="salaryTitle"><h3 id="salaryTitle">Compensation evidence</h3><div id="salaryDetails"></div><div class="outlook"><h3>Hiring outlook</h3><p id="outlookLabel" class="outlook-label"></p><p id="outlookReason"></p></div></aside>
+      </div>
+      <section class="recommendations-section" aria-labelledby="recommendationsTitle"><h3 id="recommendationsTitle">What to lead with</h3><div id="recommendations" class="recommendations"></div></section>
+      <section class="findings-section" aria-labelledby="findingsTitle"><div class="section-heading"><h3 id="findingsTitle">Evidence behind the brief</h3><label class="filter-label">Confidence<select id="confidenceFilter"><option value="all">All findings</option><option>High</option><option>Medium</option><option>Low</option></select></label></div><div id="insights" class="insights"></div></section>
+      <details id="sourcesPanel" class="evidence-panel"><summary><span>Original job advertisements</span><span class="summary-hint" id="sourceTotal"></span></summary><div class="source-controls"><label>Search sources<input id="sourceSearch" type="search" placeholder="Job title, employer or location"></label><button id="clearEvidence" class="text-button" type="button" hidden>Show all sources</button></div><p id="sourceCount" class="muted small" aria-live="polite"></p><ul id="sourceLinks" class="source-list"></ul></details>
+      <details class="notes-panel"><summary>Method, coverage and run notes</summary><div id="runNotes"></div></details>
+    </div>
+    <footer class="report-footer"><p id="reportDate"></p><p>A sample of advertised demand. Candidate supply and time-to-hire are not measured.</p></footer>
+  </article>
+</main></body></html>
