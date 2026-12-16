@@ -114,7 +114,7 @@ Tests cover clear/vague requests, repeated clarification, optional approval, bou
 
 ## Known limitations
 
-Local application, not a multi-user production service. Bind to localhost; no authentication or durable sessions. LLM relevance is not independently ground-truthed. Ambiguity detection uses a small explicit vocabulary, so unusual vague titles can slip through. Descriptions are truncated to 6,000 characters, and Adzuna supplies snippets. Conservative deduplication may merge legitimate identical openings. Missing publication dates remain in the sample with unknown recency. Remote eligibility depends on provider filters plus LLM interpretation. API schemas, models and rate limits can change. External-provider failures produce explicitly incomplete briefs, never synthetic replacements. Saved briefs are dated research snapshots, not a promise that every listing is still open; rerun the search to refresh them.
+Local application, not a multi-user production service. Bind to localhost; no authentication or durable sessions. LLM relevance is not independently ground-truthed. Ambiguity detection uses a small explicit vocabulary, so unusual vague titles can slip through. Descriptions are truncated to 6,000 characters, and Adzuna supplies snippets. Conservative deduplication may merge legitimate identical openings. Missing publication dates remain in the sample with unknown recency. Remote eligibility depends on provider filters plus LLM interpretation. API schemas, models and rate limits can change. External-provider failures produce explicitly incomplete briefs, never synthetic replacements. Saved briefs are dated research snapshots, not a promise that every listing is still open; rerun the search to refresh data.
 
 ## Sources
 
